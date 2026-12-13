@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Attention Visualizer</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main><h1>Machine Translation Attention Visualizer</h1><p>English → French · GRU encoder-decoder with additive attention</p>
+<form id="form"><label for="sentence">English sentence</label><input id="sentence" maxlength="500" required placeholder="I love learning."><button>Translate &amp; Visualize</button></form>
+<p id="status" role="status"></p><h2>Translation</h2><p id="translation">—</p><h2>Attention heatmap</h2><p>Rows: generated French tokens. Columns: English input tokens. Darker cells represent higher attention. Hover over a cell for its exact weight.</p><div id="heatmap"></div><div class="legend">0 <span></span> 1</div></main><script src="/static/script.js"></script></body></html>
