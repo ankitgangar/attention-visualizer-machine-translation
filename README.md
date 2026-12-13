@@ -40,3 +40,4 @@ POST `/api/translate` with JSON `{"sentence":"I am happy."}`. The response conta
 ## Submission
 
 Upload project source and trained model files to GitHub if your submission uses a repository. Include the working public application URL. No database or authentication is required.
+https://attention-visualizer-machine-translation.onrender.com
